@@ -1,0 +1,40 @@
+{
+  "model_name": "Lung X-Ray Classifier",
+  "model_type": "binary_classifier",
+  "task": "Normal vs Pneumonia",
+  "architecture": "resnet34",
+  "image_size": 224,
+  "batch_size": 16,
+  "epochs_freeze": 3,
+  "epochs_finetune": 5,
+  "classes": {
+    "normal": {
+      "name": "normal",
+      "description": "Healthy lungs - no signs of pneumonia"
+    },
+    "pneumonia": {
+      "name": "pneumonia",
+      "description": "Pneumonia detected - inflammation of the lungs"
+    }
+  },
+  "performance": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "auc_roc": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0
+  },
+  "confusion_matrix": [
+    [
+      36,
+      0
+    ],
+    [
+      0,
+      44
+    ]
+  ],
+  "training_date": "2026-05-12T21:01:43.604162"
+}

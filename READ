@@ -1,0 +1,24 @@
+# Обучение
+python train_lungs.py
+
+# Предсказание
+python train_lungs.py --predict chest_xray.jpg
+
+# Продолжить обучение
+python train_lungs.py --resume
+
+# Только проверить данные
+python train_lungs.py --check-data
+
+
+# Обучение
+python train_skin.py
+
+# Предсказание
+python train_skin.py --predict skin_lesion.jpg
+
+# Продолжить обучение
+python train_skin.py --resume
+
+# Только проверить данные
+python train_skin.py --check-data

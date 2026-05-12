@@ -1,0 +1,29 @@
+{
+  "model": "skin_cancer_binary",
+  "task": "Melanoma vs Normal",
+  "architecture": "resnet18",
+  "image_size": 128,
+  "batch_size": 64,
+  "epochs": 2,
+  "classes": [
+    "melanoma",
+    "normal"
+  ],
+  "performance": {
+    "accuracy": 0.8966550174737893,
+    "precision": 0.9078462348604529,
+    "recall": 0.9817767653758542,
+    "f1_score": 0.9433652530779754,
+    "auc_roc": 0.13299687364547694
+  },
+  "confusion_matrix": [
+    [
+      72,
+      175
+    ],
+    [
+      32,
+      1724
+    ]
+  ]
+}
